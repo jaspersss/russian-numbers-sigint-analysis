@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Priyom SIGINT Traffic & Metadata Dashboard</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: #0b1120; color: #e2e8f0; margin: 0; padding: 28px; }
+  h1 { font-size: 22px; margin: 0 0 6px; color: #f8fafc; }
+  p.sub { color: #94a3b8; margin: 0 0 22px; font-size: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 22px; }
+  .kpi { background: #111827; border: 1px solid #1e293b; border-radius: 10px; padding: 14px 16px; }
+  .kpi .lbl { font-size: 11px; text-transform: uppercase; color: #94a3b8; letter-spacing: .05em; }
+  .kpi .val { font-size: 24px; font-weight: 700; color: #38bdf8; margin-top: 4px; }
+  .card { background: #111827; border: 1px solid #1e293b; border-radius: 10px; padding: 18px; margin-bottom: 20px; }
+  .card h2 { font-size: 15px; margin: 0 0 12px; color: #f1f5f9; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 10px; font-size: 12px; color: #cbd5e1; }
+  .leg i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+  svg.chart { width: 100%; height: auto; display: block; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #1e293b; }
+  th { color: #94a3b8; font-weight: 600; font-size: 11px; text-transform: uppercase; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #34d399; }
+  .muted { color: #64748b; }
+</style>
+</head>
+<body>
+  <h1>Priyom OTP Corpus — SIGINT Traffic &amp; Metadata Analysis</h1>
+  <p class="sub">Analyse van 1118 messages over 10 stations (M01: 390, M12: 354, XPA2: 192, M14: 116, F06A: 21, XPA: 18, F06: 12, UNK: 8, F01: 5, M01B: 2)</p>
+
+  <div class="grid">
+    <div class="kpi"><div class="lbl">Total Messages</div><div class="val">1118</div></div>
+    <div class="kpi"><div class="lbl">Actieve Stations</div><div class="val">10</div></div>
+    <div class="kpi"><div class="lbl">Mediaan Lengte</div><div class="val">280 c</div></div>
+    <div class="kpi"><div class="lbl">Cross-Net Tweelingen</div><div class="val">0</div></div>
+    <div class="kpi"><div class="lbl">Herhaalde Startgroep</div><div class="val">32</div></div>
+  </div>
+
+  <div class="card">
+    <h2>1. Broadcast Activity by Month &amp; Network (hover bars for counts)</h2>
+    <p class='muted'>Geen volledige datums in de URL-labels aangetroffen.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Message Length Distribution (digits per message)</h2>
+    <svg viewBox="0 0 960 220" class="chart"><rect x="47.0" y="180.0" width="23.1" height="0.0" rx="2" fill="#38bdf8"><title>Length 0-24 digits: 0 messages</title></rect><text x="60.6" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">0</text><rect x="74.1" y="180.0" width="23.1" height="0.0" rx="2" fill="#38bdf8"><title>Length 25-49 digits: 0 messages</title></rect><rect x="101.2" y="180.0" width="23.1" height="0.0" rx="2" fill="#38bdf8"><title>Length 50-74 digits: 0 messages</title></rect><text x="114.8" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">50</text><rect x="128.4" y="170.1" width="23.1" height="9.9" rx="2" fill="#38bdf8"><title>Length 75-99 digits: 19 messages</title></rect><rect x="155.5" y="167.5" width="23.1" height="12.5" rx="2" fill="#38bdf8"><title>Length 100-124 digits: 24 messages</title></rect><text x="169.0" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">100</text><rect x="182.6" y="143.1" width="23.1" height="36.9" rx="2" fill="#38bdf8"><title>Length 125-149 digits: 71 messages</title></rect><rect x="209.7" y="18.0" width="23.1" height="162.0" rx="2" fill="#38bdf8"><title>Length 150-174 digits: 312 messages</title></rect><text x="223.3" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">150</text><rect x="236.8" y="172.7" width="23.1" height="7.3" rx="2" fill="#38bdf8"><title>Length 175-199 digits: 14 messages</title></rect><rect x="264.0" y="172.7" width="23.1" height="7.3" rx="2" fill="#38bdf8"><title>Length 200-224 digits: 14 messages</title></rect><text x="277.5" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">200</text><rect x="291.1" y="169.6" width="23.1" height="10.4" rx="2" fill="#38bdf8"><title>Length 225-249 digits: 20 messages</title></rect><rect x="318.2" y="141.1" width="23.1" height="38.9" rx="2" fill="#38bdf8"><title>Length 250-274 digits: 75 messages</title></rect><text x="331.8" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">250</text><rect x="345.3" y="161.3" width="23.1" height="18.7" rx="2" fill="#38bdf8"><title>Length 275-299 digits: 36 messages</title></rect><rect x="372.5" y="163.4" width="23.1" height="16.6" rx="2" fill="#38bdf8"><title>Length 300-324 digits: 32 messages</title></rect><text x="386.0" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">300</text><rect x="399.6" y="162.3" width="23.1" height="17.7" rx="2" fill="#38bdf8"><title>Length 325-349 digits: 34 messages</title></rect><rect x="426.7" y="162.9" width="23.1" height="17.1" rx="2" fill="#38bdf8"><title>Length 350-374 digits: 33 messages</title></rect><text x="440.3" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">350</text><rect x="453.8" y="159.2" width="23.1" height="20.8" rx="2" fill="#38bdf8"><title>Length 375-399 digits: 40 messages</title></rect><rect x="480.9" y="156.6" width="23.1" height="23.4" rx="2" fill="#38bdf8"><title>Length 400-424 digits: 45 messages</title></rect><text x="494.5" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">400</text><rect x="508.1" y="157.2" width="23.1" height="22.8" rx="2" fill="#38bdf8"><title>Length 425-449 digits: 44 messages</title></rect><rect x="535.2" y="162.9" width="23.1" height="17.1" rx="2" fill="#38bdf8"><title>Length 450-474 digits: 33 messages</title></rect><text x="548.7" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">450</text><rect x="562.3" y="163.9" width="23.1" height="16.1" rx="2" fill="#38bdf8"><title>Length 475-499 digits: 31 messages</title></rect><rect x="589.4" y="167.0" width="23.1" height="13.0" rx="2" fill="#38bdf8"><title>Length 500-524 digits: 25 messages</title></rect><text x="603.0" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">500</text><rect x="616.5" y="165.5" width="23.1" height="14.5" rx="2" fill="#38bdf8"><title>Length 525-549 digits: 28 messages</title></rect><rect x="643.7" y="168.6" width="23.1" height="11.4" rx="2" fill="#38bdf8"><title>Length 550-574 digits: 22 messages</title></rect><text x="657.2" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">550</text><rect x="670.8" y="174.3" width="23.1" height="5.7" rx="2" fill="#38bdf8"><title>Length 575-599 digits: 11 messages</title></rect><rect x="697.9" y="172.7" width="23.1" height="7.3" rx="2" fill="#38bdf8"><title>Length 600-624 digits: 14 messages</title></rect><text x="711.5" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">600</text><rect x="725.0" y="171.7" width="23.1" height="8.3" rx="2" fill="#38bdf8"><title>Length 625-649 digits: 16 messages</title></rect><rect x="752.2" y="173.8" width="23.1" height="6.2" rx="2" fill="#38bdf8"><title>Length 650-674 digits: 12 messages</title></rect><text x="765.7" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">650</text><rect x="779.3" y="176.4" width="23.1" height="3.6" rx="2" fill="#38bdf8"><title>Length 675-699 digits: 7 messages</title></rect><rect x="806.4" y="173.2" width="23.1" height="6.8" rx="2" fill="#38bdf8"><title>Length 700-724 digits: 13 messages</title></rect><text x="820.0" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">700</text><rect x="833.5" y="174.8" width="23.1" height="5.2" rx="2" fill="#38bdf8"><title>Length 725-749 digits: 10 messages</title></rect><rect x="860.6" y="176.9" width="23.1" height="3.1" rx="2" fill="#38bdf8"><title>Length 750-774 digits: 6 messages</title></rect><text x="874.2" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">750</text><rect x="887.8" y="175.8" width="23.1" height="4.2" rx="2" fill="#38bdf8"><title>Length 775-799 digits: 8 messages</title></rect><rect x="914.9" y="144.2" width="23.1" height="35.8" rx="2" fill="#38bdf8"><title>Length 800+ digits: 69 messages</title></rect><text x="928.4" y="204" fill="#94a3b8" font-size="10" text-anchor="middle">800</text></svg>
+  </div>
+
+  <div class="card">
+    <h2>3. Cross-Station Twins (different stations, Δt ≤ 3 days, equal length ±5 digits)</h2>
+    <table>
+      <thead><tr><th>Tijdverschil</th><th>Δ Lengte</th><th>Zender A</th><th>Zender B</th><th>Periode</th><th>Startgroepen</th></tr></thead>
+      <tbody><tr><td colspan='6' class='muted'>Geen cross-station paren binnen 3 days met gelijke lengte gevonden.</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>4. Repeated First 5-Digit Group (possible Key-ID / Page Indicator)</h2>
+    <table>
+      <thead><tr><th>5-Digit Group</th><th>Count</th><th>Messages</th></tr></thead>
+      <tbody><tr><td class='mono'><b>11100</b></td><td>21x</td><td>F06A (#1097, Onbekend), F06A (#1098, Onbekend), F06A (#1099, Onbekend), F06A (#1100, Onbekend), F06A (#1101, Onbekend), F06A (#1102, Onbekend)</td></tr>
+<tr><td class='mono'><b>27032</b></td><td>9x</td><td>M01 (#79, Onbekend), M01 (#107, Onbekend), M01 (#111, Onbekend), M01 (#180, Onbekend), M01 (#189, Onbekend), M01 (#244, Onbekend)</td></tr>
+<tr><td class='mono'><b>11166</b></td><td>9x</td><td>F06 (#873, Onbekend), F06 (#874, Onbekend), F06 (#875, Onbekend), F06 (#876, Onbekend), F06 (#877, Onbekend), F06 (#878, Onbekend)</td></tr>
+<tr><td class='mono'><b>46576</b></td><td>5x</td><td>M01 (#72, Onbekend), M01 (#78, Onbekend), M01 (#114, Onbekend), M01 (#177, Onbekend), M01 (#246, Onbekend)</td></tr>
+<tr><td class='mono'><b>82736</b></td><td>4x</td><td>M01 (#13, Onbekend), M01 (#139, Onbekend), M01 (#220, Onbekend), M01 (#267, Onbekend)</td></tr>
+<tr><td class='mono'><b>86759</b></td><td>4x</td><td>M01 (#27, Onbekend), M01 (#35, Onbekend), M01 (#84, Onbekend), M01 (#225, Onbekend)</td></tr>
+<tr><td class='mono'><b>12312</b></td><td>4x</td><td>M01 (#62, Onbekend), M01 (#309, Onbekend), M01 (#324, Onbekend), M01 (#326, Onbekend)</td></tr>
+<tr><td class='mono'><b>11177</b></td><td>4x</td><td>F01 (#868, Onbekend), F01 (#869, Onbekend), F01 (#870, Onbekend), F01 (#871, Onbekend)</td></tr>
+<tr><td class='mono'><b>43561</b></td><td>3x</td><td>M01 (#63, Onbekend), M01 (#236, Onbekend), M01 (#329, Onbekend)</td></tr>
+<tr><td class='mono'><b>57678</b></td><td>3x</td><td>M01 (#119, Onbekend), M01 (#191, Onbekend), M01 (#252, Onbekend)</td></tr>
+<tr><td class='mono'><b>65784</b></td><td>3x</td><td>M01 (#161, Onbekend), M01 (#221, Onbekend), M01 (#363, Onbekend)</td></tr>
+<tr><td class='mono'><b>83746</b></td><td>3x</td><td>M01 (#228, Onbekend), M01 (#269, Onbekend), M01 (#315, Onbekend)</td></tr>
+<tr><td class='mono'><b>12345</b></td><td>3x</td><td>M01 (#273, Onbekend), M01 (#305, Onbekend), M01 (#308, Onbekend)</td></tr>
+<tr><td class='mono'><b>61528</b></td><td>2x</td><td>M01 (#23, Onbekend), M01 (#147, Onbekend)</td></tr>
+<tr><td class='mono'><b>39573</b></td><td>2x</td><td>M01 (#48, Onbekend), M01 (#224, Onbekend)</td></tr>
+<tr><td class='mono'><b>16574</b></td><td>2x</td><td>M01 (#49, Onbekend), M01 (#320, Onbekend)</td></tr>
+<tr><td class='mono'><b>48290</b></td><td>2x</td><td>M01 (#76, Onbekend), M14 (#846, Onbekend)</td></tr>
+<tr><td class='mono'><b>91873</b></td><td>2x</td><td>M01 (#95, Onbekend), M01 (#366, Onbekend)</td></tr>
+<tr><td class='mono'><b>64738</b></td><td>2x</td><td>M01 (#123, Onbekend), M01 (#373, Onbekend)</td></tr>
+<tr><td class='mono'><b>19234</b></td><td>2x</td><td>M01 (#133, Onbekend), M01 (#262, Onbekend)</td></tr>
+<tr><td class='mono'><b>37645</b></td><td>2x</td><td>M01 (#151, Onbekend), M01 (#265, Onbekend)</td></tr>
+<tr><td class='mono'><b>18356</b></td><td>2x</td><td>M01 (#159, Onbekend), M01 (#219, Onbekend)</td></tr>
+<tr><td class='mono'><b>75648</b></td><td>2x</td><td>M01 (#163, Onbekend), M01 (#206, Onbekend)</td></tr>
+<tr><td class='mono'><b>93827</b></td><td>2x</td><td>M01 (#198, Onbekend), M01 (#260, Onbekend)</td></tr>
+<tr><td class='mono'><b>76859</b></td><td>2x</td><td>M01 (#207, Onbekend), M01 (#222, Onbekend)</td></tr></tbody>
+    </table>
+  </div>
+</body>
+</html>

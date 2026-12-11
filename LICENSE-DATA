@@ -1,0 +1,32 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 jaspersss
+
+All original analysis results, reports, hit logs, and research notes authored
+in this repository (including `FINAL_REPORT.md`, `post.md`, `notes/`, and
+derived statistical outputs in `data/`) are licensed under the Creative Commons
+Attribution 4.0 International License.
+
+Third-Party Source Data Attribution:
+The underlying raw broadcast logs, reception schedules, and archival message
+tables in `data/` and `scraper/` originate from public archives maintained by
+Priyom.org (https://priyom.org/) and the Numbers & Oddities newsletter
+(https://www.numbersoddities.nl/). Those underlying third-party logs are NOT
+covered by the MIT or CC BY 4.0 licenses of this repository and remain subject
+to their respective owners' licenses and terms.
+
+You are free to:
+- Share — copy and redistribute the licensed material in any medium or format
+  for any purpose, even commercially.
+- Adapt — remix, transform, and build upon the licensed material for any
+  purpose, even commercially.
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license,
+  and indicate if changes were made. You may do so in any reasonable manner,
+  but not in any way that suggests the licensor endorses you or your use.
+- No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license
+  permits.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode

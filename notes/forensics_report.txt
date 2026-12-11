@@ -1,0 +1,46 @@
+=== PRIYOM FAST FORENSICS RAPPORT (STRATEGIE 1 t/m 5) ===
+Geanalyseerde berichten: 1118
+
+[1] HEADER & CHECKSUM ANALYSE
+  - Groep 1 som mod 10 == 5e cijfer: 108x (verwacht bij toeval: 111.8)
+  - Groep 2 codeert berichtlengte/groepen: 5x (verwacht ~0.4x)
+      * XPA2 #922 | g1=02981 g2=00081 | len=410
+      * XPA2 #923 | g1=04187 g2=00131 | len=660
+      * XPA2 #927 | g1=09613 g2=00073 | len=365
+      * XPA2 #1030 | g1=08229 g2=00085 | len=435
+      * XPA2 #1085 | g1=07552 g2=00088 | len=445
+
+[2] END-OF-MESSAGE PADDING ANALYSE
+  - Berichten met <=2 unieke cijfers in laatste 5 posities: 17x
+      * M01 #319 (len=150) | tail10=9382677711
+      * M01 #323 (len=145) | tail10=6457077000
+      * M01 #330 (len=140) | tail10=8561955000
+      * M01 #343 (len=150) | tail10=9118725252
+      * M01 #369 (len=150) | tail10=4185201011
+
+[3] HUMAN BIAS & NUMPAD-TEST (body na eerste 10 cijfers; verwacht: dubbel=10.00%, numpad=26.00%)
+  - M01   (390 ber.): dubbel= 5.161% (z=-37.76) | triple=0.318% | numpad=31.670%
+  - M12   (354 ber.): dubbel= 9.973% (z=-0.36) | triple=0.943% | numpad=26.212%
+  - XPA2  (192 ber.): dubbel=10.071% (z=+0.70) | triple=0.947% | numpad=25.964%
+  - M14   (116 ber.): dubbel= 9.973% (z=-0.17) | triple=1.029% | numpad=26.119%
+  - F06A  ( 21 ber.): dubbel=10.183% (z=+1.00) | triple=1.039% | numpad=26.172%
+  - XPA   ( 18 ber.): dubbel= 9.481% (z=-1.82) | triple=0.781% | numpad=25.872%
+  - F06   ( 12 ber.): dubbel= 9.726% (z=-0.90) | triple=1.033% | numpad=26.222%
+  - UNK   (  8 ber.): dubbel= 9.629% (z=-0.44) | triple=1.263% | numpad=27.151%
+  - F01   (  5 ber.): dubbel= 8.421% (z=-3.52) | triple=0.739% | numpad=26.697%
+
+[4] DEEP-DIVE STARTGROEP 48290 & URL-STRUCTUUR
+  - M01 #76 (len=150) | URL: https://priyom.org/number-stations/morse/m01/tuesday-thursday-1800z
+      head30: 482905814935826294788140249205 | tail20: 43569078151397524081
+  - M14 #846 (len=280) | URL: https://priyom.org/number-stations/morse/m14/952
+      head30: 482902792693738369722897818238 | tail20: 73710289224504509410
+
+[5] CROSS-NET LENGTECLUSTERS (identieke lengte over >=3 stations)
+  - Lengte 150c (276x): {'M01': 274, 'M12': 1, 'M01B': 1} | vb: M01#8:4753612036, M01#9:4903248392, M01#12:3465712341, M01#13:8273674658
+  - Lengte 260c (23x): {'M01': 1, 'M14': 21, 'XPA2': 1} | vb: M01#388:3476427823, M14#770:7780545259, M14#773:5905659973, M14#782:6182955371
+  - Lengte 155c (20x): {'UNK': 2, 'M01': 15, 'XPA2': 2, 'M01B': 1} | vb: UNK#0:1562937941, UNK#2:4383482440, M01#17:1267834567, M01#42:8594765746
+  - Lengte 255c (20x): {'M01': 2, 'M12': 3, 'M14': 15} | vb: M01#185:3546235462, M01#393:1104262444, M12#526:4404032634, M12#661:6363371186
+  - Lengte 400c (15x): {'M12': 10, 'M14': 2, 'XPA2': 3} | vb: M12#440:4854080504, M12#442:8355611641, M12#443:5198070173, M12#457:4388783092
+  - Lengte 250c (13x): {'M01': 8, 'M12': 2, 'M14': 3} | vb: M01#380:6127744742, M01#381:6220314061, M01#390:2597160749, M01#391:7320413042
+  - Lengte 270c (12x): {'M12': 1, 'M14': 8, 'XPA2': 3} | vb: M12#700:9128751527, M14#772:8435475225, M14#775:4203597756, M14#777:8116594337
+  - Lengte 310c (12x): {'M12': 4, 'M14': 4, 'XPA': 2, 'XPA2': 2} | vb: M12#404:2610385692, M12#474:5370824046, M12#483:3011148862, M12#511:5997056752

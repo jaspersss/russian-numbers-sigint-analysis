@@ -1,0 +1,12 @@
+=== FASE 1: FORENSISCHE & STATISTISCHE ANOMALIE-AUDIT (1277 berichten) ===
+  [CHI2/MISS] #1153 M12/wednesday-friday-1210z-1310z (September 29, 2021 October 1, 2021) body=183 chi2=42.8 dbl=12.6% dist=[15,32,25,16,24,31,12,13,3,12]
+  [DUP-GRPS]  #1153 M12/wednesday-friday-1210z-1310z (September 29, 2021 October 1, 2021) dup_grps=4/36
+  Samenvatting Fase 1: E07=764, M12=513, duplo_label=1 | chi2/miss=1, low_dbl(<5%)=0, dup_grps(>=3)=1
+
+=== FASE 2: DEPTH-OF-2, RETRANSMISSIE & BLOK-MONTAGE ===
+  [ECHTE-DEPTH-OF-2] chi2=63.2 (0=10.5%, span=200) | #371 E07/tuesday-friday(December 9, 2025 December 12, 2025)@+20 vs #893 M12/monday-thursday-2000z-2300z(October 12, 2020 October 15, 2020)@+0
+  [RETRANSMISSIE] chi2=1800.0 (0=100.0%, span=200) | #715 E07/wednesday-sunday(August 5, 2018 August 8, 2018)@+0 vs #716 E07/wednesday-sunday(July 25, 2018 July 29, 2018)@+0
+
+=== FASE 3: 3-WEG DECIMALE CARRY-SCAN (30744 slices x 1277 doelen) ===
+
+=== ALLES VOLTOOID in 397.42s ===

@@ -1,0 +1,9 @@
+HIT | chi_full=78.40 (span=100) | chi64=78.19 | mode=A+B-C | nets=m01/m01/m12 | A=31@+19 | B=202@+7 | C=563@+0
+HIT | chi_full=75.20 (span=119) | chi64=78.81 | mode=A-B-C | nets=m01/m01/m12 | A=98@+0 | B=261@+21 | C=635@+7
+HIT | chi_full=79.68 (span=138) | chi64=79.44 | mode=A-B-C | nets=m01/m01/xpa2 | A=108@+0 | B=267@+12 | C=1037@+39
+HIT | chi_full=83.48 (span=145) | chi64=83.19 | mode=A-B-C | nets=m01/m12/xpa2 | A=117@+0 | B=585@+43 | C=1046@+14
+HIT | chi_full=82.83 (span=115) | chi64=80.06 | mode=A-B-C | nets=m01/m12/xpa2 | A=151@+35 | B=487@+0 | C=1081@+15
+HIT | chi_full=84.45 (span=119) | chi64=80.69 | mode=A+B-C | nets=m01/xpa2/xpa2 | A=211@+31 | B=904@+29 | C=977@+0
+HIT | chi_full=84.56 (span=123) | chi64=79.12 | mode=A-B-C | nets=m01/m12/m14 | A=358@+27 | B=557@+9 | C=802@+0
+HIT | chi_full=83.33 (span=120) | chi64=79.12 | mode=A-B-C | nets=m12/m12/m14 | A=513@+0 | B=694@+2 | C=830@+3
+HIT | chi_full=221.79 (span=213) | chi64=83.50 | mode=A+B-C | nets=m14/m14/f06 | A=811@+5 | B=821@+42 | C=875@+0

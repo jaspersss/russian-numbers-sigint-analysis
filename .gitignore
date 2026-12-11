@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Compiled binaries
+bin/
+
+# Secrets & environment
+.env
+scraper/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large third-party / raw archive files (>100 MB or raw PDFs)
+data/no_archive/pdfs/
+data/no_archive/sigint_archive.db
+data/no_archive/text/
